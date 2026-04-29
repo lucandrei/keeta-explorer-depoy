@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/studio/Documents/keeta-explorer status --short)",
+      "Bash(git -C /Users/studio/Documents/keeta-explorer commit -m ' *)",
+      "Bash(pnpm --dir /Users/studio/Documents/keeta-explorer build)",
+      "Bash(node -e \"const sdk = require\\('@keetanetwork/keetanet-client'\\); console.log\\(Object.keys\\(sdk\\)\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(node --input-type=module)",
+      "Bash(pnpm tsc *)",
+      "Bash(pnpm build *)",
+      "Bash(pnpm dev *)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(kill %1)",
+      "Bash(curl -s https://explorer.keeta.com/)",
+      "Bash(curl -s https://explorer.keeta.com/assets/index-CEcVHZtH.js)",
+      "Bash(grep -oE '\"\\(swap|send|receive|delegate|transfer|mint|burn|stake|vote|permission|certificate|identifier|admin|fee|Swap|Send|Receive|Delegate|Transfer|Mint|Burn|Stake|Vote|Permission|Certificate|Identifier|Admin|Fee|SET_REP|SET_INFO|MODIFY_PERMISSIONS|CREATE_IDENTIFIER|TOKEN_ADMIN|MANAGE_CERT\\)[^\"]{0,30}\"')",
+      "Bash(grep -oE '\"\\(Swap|Send|Receive|Delegate|Transfer|Mint|Burn|Create Token|Create Identifier|Set Info|Set Representative|Modify Permissions|Manage Certificate|Admin|Unknown|Other|Open\\)[^\"]{0,40}\"')",
+      "Bash(curl -s \"https://explorer.keeta.com/\")",
+      "Bash(grep -oP '\"\\(send|receive|swap|delegate|mint|burn|open|create|transfer|set_rep|set_info|modify|admin|fee|unknown\\)[^\"]{0,30}\"' -i)",
+      "Bash(grep -oP 'function .{0,5}L\\\\\\(x,U,Y,et,pt,z\\\\\\).{0,300}')",
+      "Bash(grep -oP 'const HL=.{0,400}')",
+      "Bash(grep -oP 'function FL\\\\\\(x,U,Y,et,pt,z\\\\\\).{0,300}')",
+      "WebFetch(domain:www.figma.com)",
+      "Bash(curl -s \"https://www.figma.com/design/czV5QnnfzoshspzXLJzBcU/Keeta?node-id=6346-64552&m=dev\" -L -I)",
+      "mcp__figma__get_design_context",
+      "Bash(curl -s http://localhost:3001)",
+      "Bash(curl -s https://explorer.test.keeta.com/)",
+      "WebFetch(domain:explorer.test.keeta.com)",
+      "Bash(curl -s https://explorer.test.keeta.com/assets/index-CEcVHZtH.js)"
+    ]
+  }
+}
